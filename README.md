@@ -249,6 +249,15 @@ Arena 本身生命周期与 MemoryPool 绑定，`unique_ptr` 让所有权语义�
 
 ---
 
+## 一些其他的线程池参考
+
+C++17 std::pmr（Polymorphic Memory Resource）  
+folly/folly/memory/ThreadCachedArena.h  
+https://github.com/foonathan/memory  
+https://github.com/mtrebi/memory-allocators    
+https://github.com/cacay/MemoryPool/blob/master/C-11/MemoryPool.h  
+
+
 ## License
 
 [MIT](LICENSE)
